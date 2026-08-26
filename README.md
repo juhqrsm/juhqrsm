@@ -5,7 +5,7 @@ Uma certeza que carrego comigo: não importa o que digam a você, palavras e ide
 <br> <br>
 Sou estudante de Análise e Desenvolvimento de Sistemas e estou ingressando no mercado de tecnologia pronta para gerar impacto. Tenho foco no desenvolvimento Fullstack, atuando com entusiasmo desde a criação de interfaces no Front-End até a estruturação de Bancos de Dados.
 <br> <br>
-Trago como diferenciais o aprendizado rápido, a curiosidade técnica e a vontade de resolver problemas reais através da tecnologia. Também estou Aberta a trocas de experiências, networking e novos desafios. Vamos conversar?
+Trago como diferenciais o aprendizado rápido, a curiosidade técnica e a vontade de resolver problemas reais através da tecnologia. Também estou aberta a trocas de experiências, networking e novos desafios. Vamos conversar?
 
 ---
 
